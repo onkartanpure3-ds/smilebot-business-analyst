@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 🦷 SmileBot – AI Chatbot for GentleCare Dental Clinic
 (End-to-End Business Analysis Case Study)
 
