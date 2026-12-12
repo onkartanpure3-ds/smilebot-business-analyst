@@ -1,0 +1,25 @@
+Summary,Issue Type,Description,Story Points
+US-01 View clinic information,Story,"As a patient, I want clinic timings, services and address so that I can plan a visit.
+
+Acceptance criteria: Correct timings, services, address and contact are shown.",2
+US-02 Book appointment,Story,"As a patient, I want to book through the chatbot so that I do not need to call.
+
+Acceptance criteria: Collects name, phone, service, date and time; checks availability; gives Appointment ID. A taken slot prompts another choice.",5
+US-03 Reschedule appointment,Story,"As a patient, I want to reschedule so that I can pick a better time.
+
+Acceptance criteria: Verifies phone and Appointment ID; checks new slot; confirms the update.",3
+US-04 Cancel appointment,Story,"As a patient, I want to cancel so that the slot is freed.
+
+Acceptance criteria: Verifies phone and Appointment ID; confirms cancellation; invalid details are refused.",3
+US-05 Receive dental care tips,Story,"As a patient, I want general care tips so that I can look after my teeth.
+
+Acceptance criteria: Tips are general and state they do not replace professional advice.",1
+US-06 Emergency guidance,Story,"As a patient with urgent pain, I want immediate guidance so that I can get help quickly.
+
+Acceptance criteria: Shows the predefined emergency message and the clinic phone number.",2
+US-07 Request a callback,Story,"As a patient, I want to request a callback so that staff can help me.
+
+Acceptance criteria: Collects name, phone and reason; confirms the request was recorded.",2
+US-08 Talk to a human,Story,"As a patient, I want to reach a person so that complex questions get answered.
+
+Acceptance criteria: Offers handover on request or when a question is not understood.",3
